@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    background-color: #f6f5fa;
+    color: #160f29;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: 'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .shoe-stage-light {
+    background-color: #faf8ff;
+    background-image:
+      radial-gradient(circle at 50% 48%, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0) 64%),
+      radial-gradient(circle at 12% 18%, rgba(243, 238, 255, 0.95) 0%, transparent 55%),
+      radial-gradient(circle at 88% 84%, rgba(254, 247, 226, 0.95) 0%, transparent 55%),
+      radial-gradient(rgba(109, 40, 217, 0.085) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 100% 100%, 14px 14px;
+  }
+
+  .shoe-stage-dark {
+    background-color: #110b22;
+    background-image:
+      radial-gradient(circle at 52% 48%, rgba(124, 58, 237, 0.34) 0%, rgba(17, 11, 34, 0) 62%),
+      linear-gradient(125deg, rgba(250, 204, 21, 0.1) 0%, transparent 45%, rgba(124, 58, 237, 0.16) 100%),
+      linear-gradient(180deg, #110b22 0%, #1e113a 100%);
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1eff8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c4b5fd;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6d28d9;
+}
+
+/* Price range slider styling */
+input[type='range'].nt-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+}
+
+input[type='range'].nt-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 16px;
+  width: 16px;
+  border-radius: 9999px;
+  background: #f5b818;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+}
+
+input[type='range'].nt-range::-moz-range-thumb {
+  height: 16px;
+  width: 16px;
+  border-radius: 9999px;
+  background: #f5b818;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+}
